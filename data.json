@@ -16097,6 +16097,12 @@
       "filePath": "pdfs/20_百雀羚50g至臻皙白_水能量霜肩套.pdf"
     },
     {
+      "id": 3,
+      "record_id": 15,
+      "file_name": "百雀羚50g至臻皙白、水能量霜外盖.pdf",
+      "filePath": "pdfs/15_百雀羚50g至臻皙白_水能量霜外盖.pdf"
+    },
+    {
       "id": 4,
       "record_id": 17,
       "file_name": "百雀羚50g至臻皙白、水能量霜外瓶.pdf",
@@ -16647,12 +16653,6 @@
       "record_id": 93,
       "file_name": "伯龙男士控油净、保湿100m洁面外盖.pdf",
       "filePath": "pdfs/93_伯龙男士控油净_保湿100m洁面外盖.pdf"
-    },
-    {
-      "id": 105,
-      "record_id": 94,
-      "file_name": "伯龙男士控油净、保湿100m洁面内盖.pdf",
-      "filePath": "pdfs/94_伯龙男士控油净_保湿100m洁面内盖.pdf"
     },
     {
       "id": 106,
@@ -17471,10 +17471,10 @@
       "filePath": "pdfs/120_100g帧颜洁面-外盖.pdf"
     },
     {
-      "id": 3,
-      "record_id": 15,
-      "file_name": "百雀羚50g至臻皙白、水能量霜外盖.pdf",
-      "filePath": "pdfs/15_百雀羚50g至臻皙白_水能量霜外盖.pdf"
+      "id": 105,
+      "record_id": 94,
+      "file_name": "伯龙男士控油净、保湿100m洁面内盖.pdf",
+      "filePath": "pdfs/94_伯龙男士控油净_保湿100m洁面内盖.pdf"
     },
     {
       "id": 10,
@@ -17546,6 +17546,6 @@
     "displayColumn": "模具状态"
   },
   "editPassword": "PECHOIN1931",
-  "lastUpdated": "2026-12-01T08:59:56.382Z",
+  "lastUpdated": "2026-12-01T09:04:15.985Z",
   "version": 2
 }
